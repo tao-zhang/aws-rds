@@ -1,0 +1,13 @@
+# Terraform local state and plan files
+*.tfstate
+*.tfstate.backup
+crash.log
+
+# .terraform directory (plugins, modules, etc.)
+.terraform/
+
+# Sensitive files (if any)
+*.tfvars
+
+# Plan output files
+*.tfplan
